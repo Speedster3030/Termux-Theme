@@ -1,7 +1,7 @@
 
 ## Getting Started
 
-Open your terminal in the project folder (the one containing `install.sh`).
+Open your terminal in the project folder and look for `install.sh`.
 
 ### Step 1: Make the script executable
 
