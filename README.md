@@ -15,7 +15,7 @@ chmod +x install.sh
 ./install.sh
 ```
 
-### Step 3: Launch the app
+### Step 3: Launch the program
 
 ```bash
 theme
