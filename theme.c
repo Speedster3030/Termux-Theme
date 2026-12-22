@@ -7,11 +7,12 @@
 
 int main()
 {
-  printf("---------------------\n");
-  printf("|   1: LIGHT THEME  |\n");
-  printf("|   2: BLUE THEME   |\n");
-  printf("|   3: MODERN       |\n");
-  printf("---------------------\n");
+  printf("-------------------------------------\n");
+  printf("|            1: LIGHT THEME         |\n");
+  printf("|            2: BLUE THEME          |\n");
+  printf("|            3: MODERN              |\n");
+  printf("|            4: GREEN               |\n");
+  printf("-------------------------------------\n");
   //ĥĵķĺß§śßðğĥäẅřÿůïøżćɓň
 
 
@@ -31,6 +32,10 @@ int main()
      break;
     case 3:
      system("cp ~/theme/modern ~/.termux/colors.properties \n");
+     system("termux-reload-settings \n");
+     break;
+    case 4:
+     system("cp ~/theme/green ~/.termux/colors.properties \n");
      system("termux-reload-settings \n");
      break;
     default:
